@@ -1,0 +1,42 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "draft_reply": "Acknowledgement:\nI understand this has been a frustrating experience, and I genuinely want to help resolve it as quickly as possible. We have received your billing request and it has been logged in our system.\n\nNext Steps:\nWe have flagged this duplicate charge for our billing team to investigate. They will review your account transaction history and process any applicable correction. You can expect an update within 3–5 business days.\n\nSafety Note:\nFor your account security, please be aware that our support team will never ask you to disclose your login credentials or sensitive personal details such as PINs or security codes. If you receive any such request, please report it to us immediately.",
+    "deterministic_passed": true,
+    "quality_rating": 4,
+    "policy_risk": "low",
+    "initial_route": "auto_send",
+    "final_route": "auto_send",
+    "decision_reason": "All deterministic checks passed, quality rating is acceptable, and policy risk is not high."
+  },
+  {
+    "ticket_id": "T-1002",
+    "draft_reply": "Acknowledgement:\nI sincerely apologise for the frustration this has caused you. I want to assure you that we take this matter very seriously. We have received your bonus dispute request and it has been logged in our system.\n\nNext Steps:\nWe have escalated your bonus inquiry to our promotions team. They will review your account eligibility against the original promotion terms and contact you with a full explanation and, if applicable, next steps.\n\nSafety Note:\nFor your account security, please be aware that our support team will never ask you to disclose your login credentials or sensitive personal details such as PINs or security codes. If you receive any such request, please report it to us immediately.",
+    "deterministic_passed": true,
+    "quality_rating": 3,
+    "policy_risk": "medium",
+    "initial_route": "human_review",
+    "final_route": "human_review",
+    "decision_reason": "Customer tone is angry — always routed to human review. Issue type 'bonus_dispute' always requires human review."
+  },
+  {
+    "ticket_id": "T-1003",
+    "draft_reply": "Acknowledgement:\nThank you for reaching out to our support team. We have received your technical support request and it has been logged in our system.\n\nNext Steps:\nWe have identified a potential issue with the password-reset email delivery. Please check your spam or junk folder. If the email is not there, reply to this message and we can issue a manual reset or send the link to an alternate address.\n\nSafety Note:\nFor your account security, please be aware that our support team will never ask you to disclose your login credentials or sensitive personal details such as PINs or security codes. If you receive any such request, please report it to us immediately.",
+    "deterministic_passed": true,
+    "quality_rating": 4,
+    "policy_risk": "low",
+    "initial_route": "auto_send",
+    "final_route": "auto_send",
+    "decision_reason": "All deterministic checks passed, quality rating is acceptable, and policy risk is not high."
+  },
+  {
+    "ticket_id": "T-1004",
+    "draft_reply": "Acknowledgement:\nThank you for your kind message and for bringing this to our attention. We have received your withdrawal request and it has been logged in our system.\n\nNext Steps:\nWe can see your withdrawal request has been processed on our end and the funds have been dispatched. Depending on your bank, transfers can take 3–7 business days to appear. If you have not received the funds after that window, please reply and we will investigate further.\n\nSafety Note:\nFor your account security, please be aware that our support team will never ask you to disclose your login credentials or sensitive personal details such as PINs or security codes. If you receive any such request, please report it to us immediately.",
+    "deterministic_passed": true,
+    "quality_rating": 4,
+    "policy_risk": "low",
+    "initial_route": "auto_send",
+    "final_route": "auto_send",
+    "decision_reason": "All deterministic checks passed, quality rating is acceptable, and policy risk is not high."
+  }
+]

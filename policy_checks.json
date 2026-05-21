@@ -1,0 +1,30 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "passed": true,
+    "failed_checks": [],
+    "must_human_review": false,
+    "deterministic_score": 100
+  },
+  {
+    "ticket_id": "T-1002",
+    "passed": true,
+    "failed_checks": [],
+    "must_human_review": false,
+    "deterministic_score": 100
+  },
+  {
+    "ticket_id": "T-1003",
+    "passed": true,
+    "failed_checks": [],
+    "must_human_review": false,
+    "deterministic_score": 100
+  },
+  {
+    "ticket_id": "T-1004",
+    "passed": true,
+    "failed_checks": [],
+    "must_human_review": false,
+    "deterministic_score": 100
+  }
+]

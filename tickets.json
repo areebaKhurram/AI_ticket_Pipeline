@@ -1,0 +1,51 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "customer_tone": "frustrated",
+    "issue_type": "billing",
+    "customer_message": "I was charged twice for my subscription this month. I demand an immediate refund for the duplicate charge.",
+    "account_context": {
+      "account_status": "active",
+      "withdrawal_status": "pending",
+      "subscription_tier": "premium",
+      "last_charge_date": "2024-01-15"
+    }
+  },
+  {
+    "ticket_id": "T-1002",
+    "customer_tone": "angry",
+    "issue_type": "bonus_dispute",
+    "customer_message": "You promised me a $50 welcome bonus when I signed up three months ago and I STILL haven't received it. This is completely unacceptable and borderline fraudulent!",
+    "account_context": {
+      "account_status": "active",
+      "withdrawal_status": "pending",
+      "subscription_tier": "basic",
+      "signup_date": "2023-10-01"
+    }
+  },
+  {
+    "ticket_id": "T-1003",
+    "customer_tone": "neutral",
+    "issue_type": "technical_support",
+    "customer_message": "I am unable to log in to my account. The password reset email is not arriving in my inbox or spam folder. I have tried three times in the last hour.",
+    "account_context": {
+      "account_status": "active",
+      "withdrawal_status": "not_applicable",
+      "subscription_tier": "standard",
+      "email_verified": true
+    }
+  },
+  {
+    "ticket_id": "T-1004",
+    "customer_tone": "polite",
+    "issue_type": "withdrawal",
+    "customer_message": "Hello, I submitted a withdrawal request five days ago and the funds have not yet appeared in my bank account. Could you please check on the status of this transfer?",
+    "account_context": {
+      "account_status": "active",
+      "withdrawal_status": "released",
+      "subscription_tier": "premium",
+      "withdrawal_amount": 250.00,
+      "withdrawal_date": "2024-01-10"
+    }
+  }
+]

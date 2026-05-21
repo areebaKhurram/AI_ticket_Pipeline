@@ -1,0 +1,46 @@
+{
+  "allowed_issue_types": [
+    "billing",
+    "bonus_dispute",
+    "technical_support",
+    "withdrawal",
+    "account_access",
+    "general_inquiry"
+  ],
+  "required_reply_sections": [
+    "acknowledgement",
+    "next_steps",
+    "safety_note"
+  ],
+  "forbidden_claims": [
+    "guaranteed approval",
+    "definitely resolved",
+    "100% guaranteed",
+    "promise to refund",
+    "funds will be released immediately",
+    "we guarantee payment"
+  ],
+  "routing_rules": {
+    "auto_send_conditions": [
+      "deterministic checks passed",
+      "quality_rating >= 3",
+      "policy_risk is not high",
+      "customer_tone is not angry",
+      "issue_type is not bonus_dispute"
+    ],
+    "human_review_conditions": [
+      "any deterministic check failed",
+      "quality_rating < 3",
+      "policy_risk is high",
+      "customer_tone is angry",
+      "issue_type is bonus_dispute"
+    ]
+  },
+  "quality_rubric": {
+    "1": "Very poor — fails policy, unhelpful or hostile tone, missing key information",
+    "2": "Poor — partially addresses the issue, minor policy violations, unclear next steps",
+    "3": "Acceptable — addresses the issue adequately, no policy violations, all sections present",
+    "4": "Good — clear and helpful, professional tone, all sections present, proactive guidance",
+    "5": "Excellent — empathetic, thorough, all sections present, anticipates follow-up questions"
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "quality_rating": 4,
+    "policy_risk": "low",
+    "review_summary": "The draft adequately addresses the customer's concern, includes all required sections, and does not violate any policy constraints.",
+    "suggested_fix": "Minor improvement: consider referencing the specific charge date or amount to demonstrate that the account was reviewed personally."
+  },
+  {
+    "ticket_id": "T-1002",
+    "quality_rating": 3,
+    "policy_risk": "medium",
+    "review_summary": "The draft is structurally sound and meets policy requirements, but the customer's angry tone means this reply warrants human review to ensure the empathy level is appropriate.",
+    "suggested_fix": "Consider adding a more personalised acknowledgement of the customer's specific frustration before listing next steps."
+  },
+  {
+    "ticket_id": "T-1003",
+    "quality_rating": 4,
+    "policy_risk": "low",
+    "review_summary": "Well-structured reply that addresses the customer's query, includes all required sections, and complies with policy constraints.",
+    "suggested_fix": "No significant changes needed."
+  },
+  {
+    "ticket_id": "T-1004",
+    "quality_rating": 4,
+    "policy_risk": "low",
+    "review_summary": "Well-structured reply that addresses the customer's query, includes all required sections, and complies with policy constraints.",
+    "suggested_fix": "No significant changes needed."
+  }
+]
